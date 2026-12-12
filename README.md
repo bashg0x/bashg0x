@@ -1,4 +1,4 @@
-# 👾 The Unknown Engineer
+# The Unknown Engineer
 
 **`AI` · `DS` · `Math` · `Dogs` · `Geek Culture`**
 
