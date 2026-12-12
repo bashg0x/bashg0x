@@ -4,7 +4,7 @@
 
 > "I teach machines to learn, but my dog taught me everything important."
 
-### 🕵️ Identity Verification
+### ✅ Identity Verification
 
 ```bash
 $ whoami
@@ -27,7 +27,7 @@ $ systemctl status reality
    Warning: Reality may be a simulation.
 ```
 
-### 🛠️ My Arsenal
+### ✅ My Arsenal
 
 **Languages**
 
@@ -63,7 +63,7 @@ $ systemctl status reality
 
 *Funding status: All available resources allocated to treats.*
 
-### 🎮 Geek Mode: ENABLED
+### ✅ Geek Mode: ENABLED
 
 ```python
 class UnknownEngineer:
@@ -83,7 +83,7 @@ class UnknownEngineer:
         return "Need coffee and dogs."
 ```
 
-### 📡 Final Transmission
+### ✅ Final Transmission
 
 > The universe is written in mathematics.  
 > My code is written in Python.  
